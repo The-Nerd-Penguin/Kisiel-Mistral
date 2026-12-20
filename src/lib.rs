@@ -201,7 +201,7 @@ impl Plugin for KisielPlugin {
 
     async fn on_load(&self, context: Context) -> pumpkin_plugin_api::Result<()> {
         context.register_permission(&Permission {
-            node: "kisiel:give".to_string(),
+            node: "kisiel-pumpkin:give".to_string(),
             description: "Allows giving Kisiel food and blocks".to_string(),
             default: PermissionDefault::Op(PermissionLevel::Two),
             children: vec![],
@@ -210,7 +210,7 @@ impl Plugin for KisielPlugin {
             .then(CommandNode::literal("food").execute(GiveExecutor(KisielKind::Food)))
             .then(CommandNode::literal("block").execute(GiveExecutor(KisielKind::Block)));
         context
-            .register_command(command, "kisiel:give".to_string())
+            .register_command(command, "kisiel-pumpkin:give".to_string())
             .await;
         register_recipes(&context).await?;
         context.register_event_handler::<PlayerItemConsumeEvent, _>(
