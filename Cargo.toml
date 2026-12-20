@@ -1,0 +1,17 @@
+[package]
+name = "kisiel-pumpkin"
+version = "0.1.0"
+edition = "2024"
+description = "Kisiel food and honey-like block compatibility plugin for PumpkinMC"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+pumpkin-plugin-api = "0.3.0"
+tracing = "0.1"
+
+[profile.release]
+lto = true
+opt-level = "s"
