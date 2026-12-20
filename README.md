@@ -15,7 +15,7 @@ Le [bloc de miel](https://minecraft.wiki/w/Honey_Block) ralentit les entités, a
 - Consommation du Kisiel : retire le poison et ajoute Régénération I pendant 5 secondes, en plus des valeurs alimentaires de la bouteille de miel.
 - Recette de nourriture sans forme : pomme + sucre + pomme de terre + bouteille en verre.
 - Recette de bloc sans forme : bloc de miel + pomme + sucre + pomme de terre.
-- Commandes `/kisiel food` et `/kisiel block`, avec la permission `kisiel:give` réservée aux opérateurs de niveau 2 par défaut.
+- Commandes `/kisiel food` et `/kisiel block`, avec la permission `kisiel-pumpkin:give` réservée aux opérateurs de niveau 2 par défaut.
 
 La pomme de terre représente la fécule, car Minecraft ne possède pas d'objet fécule de pomme de terre.
 
